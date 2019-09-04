@@ -1,5 +1,7 @@
-Exercise:  Students were asked to spend 1 minute jotting down thoughts on a topic and then they switched papers rotating through the following 6 topics related to Data Management:  Data, Storage, Standards, Process, Documentation, and Challenges.  
+**Exercise**:  Students were asked to spend 1 minute jotting down thoughts on a topic and then they switched papers rotating through the following 6 topics related to Data Management:  Data, Storage, Standards, Process, Documentation, and Challenges. 
+ 
 Transcript of Getting to Know you exercise
+
 **Data**
 -	Equipment failure
 -	Making sure collected data is stored in the right place
@@ -51,6 +53,7 @@ o	We often don’t even know that a database exists… or what is in it, or how 
 -	Open data sharing
 -	File name, metadata, state of cleanliness, accessibility, backups, file types
 -	How long do you store for? Who can access? *Making sure students don’t “Store” things on personal computers only i.e. after graduation
+
 **Standards**
 
 -	Why are these important?
@@ -73,6 +76,7 @@ o	We often don’t even know that a database exists… or what is in it, or how 
 -	Need more consistent procedures/management within labs AND between labs!!!
 -	Important for longevity of projects/data (comparable between years), building temporal story
 -	Standards what?  It seems like standards are not a thing but IT WOULD BE SO USEFUL TO HAVE SOME GUIDANCE
+
 **Process**
 -	Determine what needs to be done/questions to be answered
 -	Decide what methods would be best to do so
