@@ -2,3 +2,9 @@
 
 ### Link to Data Management Video
 [Data Sharing and Management SNAFU in 3 Acts](https://www.youtube.com/watch?v=N2zK3sAtr-4)
+
+### Link to USGS Webinar:  Modernizing Water Time-Series Data Collection & Processing
+Hydrology expert Joe Nielsen provides an inside look at how the USGS has updated its continuous water data collection and management practices. Get tips for real-time, paperless data production.
+
+
+[USGS Webinar:  Modernizing Water Time-Series Data Collection & Processing](https://aquaticinformatics.com/resources/webinars/usgs-webinar/?mkt_tok=eyJpIjoiWWpabE1EVmxOV0ppWW1aaCIsInQiOiIyR1BmVnBhVmZPZ3Q1bXBzZU11bzUxbkpGQ05FcVhESnlHOHFvWGZ1Qm5QVTFDczk5eDFZTE5oZ1VtSXpEbzNUMTN1SDFhVzNxdlpSXC82RFNVNkkyNUpWYjYzbTdNVVlmUlpvQkw0RDFabXJJVE5SQkdnbHpSQk5sQ0Y5OHY2RXcifQ%3D%3D)
