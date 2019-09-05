@@ -40,6 +40,19 @@ Hydrology expert Joe Nielsen provides an inside look at how the USGS has updated
 [USGS Webinar:  Modernizing Water Time-Series Data Collection & Processing](https://aquaticinformatics.com/resources/webinars/usgs-webinar/?mkt_tok=eyJpIjoiWWpabE1EVmxOV0ppWW1aaCIsInQiOiIyR1BmVnBhVmZPZ3Q1bXBzZU11bzUxbkpGQ05FcVhESnlHOHFvWGZ1Qm5QVTFDczk5eDFZTE5oZ1VtSXpEbzNUMTN1SDFhVzNxdlpSXC82RFNVNkkyNUpWYjYzbTdNVVlmUlpvQkw0RDFabXJJVE5SQkdnbHpSQk5sQ0Y5OHY2RXcifQ%3D%3D)
 
 ### Photo Managers
+* Review looking at alternatives to Picasa
 
+[Open Source Photo tools - Photo Organizers](https://opensource.com/alternatives/picasa)
+
+* Review of Photo Management offerings (free/not free alternatives).  Offers some description of functionality
+
+[POV-On paid photo management software](https://www.softwarehow.com/best-photo-manager/)
+
+* Tropy:  A tool designed for managing photos of archival documents but could have application in any field?  
+
+
+[Tropy Main site and download location](https://tropy.org/)
+
+[Review of Tropy](https://www.softwarehow.com/best-photo-manager/)
 
 
