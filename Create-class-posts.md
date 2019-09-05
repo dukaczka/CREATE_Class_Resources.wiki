@@ -1,13 +1,12 @@
-### Transcript of Brainstorming exercise
-[Transcript of brainstorming exercise (Thoughts on various aspects of Data Management)](https://github.com/dukaczka/Data_Management_Resources/wiki/Transcript_DM_BrainstormingCREATE)
 
-### Link to Data Management Video
-[Data Sharing and Management SNAFU in 3 Acts](https://www.youtube.com/watch?v=N2zK3sAtr-4)
 
-### Link to USGS Webinar:  Modernizing Water Time-Series Data Collection & Processing
-Hydrology expert Joe Nielsen provides an inside look at how the USGS has updated its continuous water data collection and management practices. Get tips for real-time, paperless data production.
+## Data Management Plan Guidance
 
-[USGS Webinar:  Modernizing Water Time-Series Data Collection & Processing](https://aquaticinformatics.com/resources/webinars/usgs-webinar/?mkt_tok=eyJpIjoiWWpabE1EVmxOV0ppWW1aaCIsInQiOiIyR1BmVnBhVmZPZ3Q1bXBzZU11bzUxbkpGQ05FcVhESnlHOHFvWGZ1Qm5QVTFDczk5eDFZTE5oZ1VtSXpEbzNUMTN1SDFhVzNxdlpSXC82RFNVNkkyNUpWYjYzbTdNVVlmUlpvQkw0RDFabXJJVE5SQkdnbHpSQk5sQ0Y5OHY2RXcifQ%3D%3D)
+### Data Management Plan elements described with sample text for each
+From North Carolina State University Library:
+
+[Elements of a Data Management Plan - with examples](https://www.lib.ncsu.edu/data-management/how_to_dmp)
+
 
 ### Data Management Plan Examples:
 This is an interesting document as it identifies positive and negative examples of answers for the various sections.  
@@ -27,6 +26,20 @@ DataONE - Example from a Best Practices workshop
 
 [Effects of temperatures and salinity on population growth of the estuarine copepod, Eurytemora affinis](https://www.dataone.org/sites/all/documents/DMP_Copepod_Formatted.pdf)
 
+## Other 
+
+### Transcript of Brainstorming exercise
+[Transcript of brainstorming exercise (Thoughts on various aspects of Data Management)](https://github.com/dukaczka/Data_Management_Resources/wiki/Transcript_DM_BrainstormingCREATE)
+
+### Link to Data Management Video
+[Data Sharing and Management SNAFU in 3 Acts](https://www.youtube.com/watch?v=N2zK3sAtr-4)
+
+### Link to USGS Webinar:  Modernizing Water Time-Series Data Collection & Processing
+Hydrology expert Joe Nielsen provides an inside look at how the USGS has updated its continuous water data collection and management practices. Get tips for real-time, paperless data production.
+
+[USGS Webinar:  Modernizing Water Time-Series Data Collection & Processing](https://aquaticinformatics.com/resources/webinars/usgs-webinar/?mkt_tok=eyJpIjoiWWpabE1EVmxOV0ppWW1aaCIsInQiOiIyR1BmVnBhVmZPZ3Q1bXBzZU11bzUxbkpGQ05FcVhESnlHOHFvWGZ1Qm5QVTFDczk5eDFZTE5oZ1VtSXpEbzNUMTN1SDFhVzNxdlpSXC82RFNVNkkyNUpWYjYzbTdNVVlmUlpvQkw0RDFabXJJVE5SQkdnbHpSQk5sQ0Y5OHY2RXcifQ%3D%3D)
+
+### Photo Managers
 
 
 
