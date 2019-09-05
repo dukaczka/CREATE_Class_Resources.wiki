@@ -9,5 +9,10 @@ Hydrology expert Joe Nielsen provides an inside look at how the USGS has updated
 
 [USGS Webinar:  Modernizing Water Time-Series Data Collection & Processing](https://aquaticinformatics.com/resources/webinars/usgs-webinar/?mkt_tok=eyJpIjoiWWpabE1EVmxOV0ppWW1aaCIsInQiOiIyR1BmVnBhVmZPZ3Q1bXBzZU11bzUxbkpGQ05FcVhESnlHOHFvWGZ1Qm5QVTFDczk5eDFZTE5oZ1VtSXpEbzNUMTN1SDFhVzNxdlpSXC82RFNVNkkyNUpWYjYzbTdNVVlmUlpvQkw0RDFabXJJVE5SQkdnbHpSQk5sQ0Y5OHY2RXcifQ%3D%3D)
 
-### DAta Management Plans
+### Data Management Plan Examples:
+* This is an interesting document as it identifies positive and negative examples of answers for the various sections.  
+[NSF ENG Data Management Plan Template for the University of Michigan College of Engineering](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/86586/CoE_DMP_template_v1.pdf?sequence=1&isAllowed=y)
+
+* 
+
 
