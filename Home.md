@@ -1,5 +1,8 @@
 CREATE Class posts
 
+## Class Presentation
+[Download Slides](https://github.com/dukaczka/CREATE_Class_Resources/blob/0197ff28e3afed6b4cc43d358bbd6214966a9ee0/CREATE_DM_Workshop_FINAL_POST.pptx)
+[Download Site for powerpoint slide](https://github.com/dukaczka/CREATE_Class_Resources/blob/0197ff28e3afed6b4cc43d358bbd6214966a9ee0/CREATE_DM_Workshop_FINAL_POST.pptx)
 ## Data Management Plan Guidance
 
 ### Data Management Plan elements described with sample text for each
