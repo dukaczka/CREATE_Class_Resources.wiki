@@ -3,7 +3,7 @@
 
 1. [MANTRA - The Importance of Good File Management](https://www.youtube.com/watch?v=i2jcOJOFUZg) [3:17]
 
-2. [MANTRA - Organising Data (https://www.youtube.com/watch?v=RhxVmYtKqIY&list=PL2XF5RiVI7GMB6mlitNrD38Z82i2qOmZR&index=3) [2:25]
+2. [MANTRA - Organising Data](https://www.youtube.com/watch?v=RhxVmYtKqIY&list=PL2XF5RiVI7GMB6mlitNrD38Z82i2qOmZR&index=3) [2:25]
 - Organize for current project and future/linked projects therefore it is important to be able to locate previously collected materials.
 
 3. [Importance of Data Management](https://www.youtube.com/watch?v=YQNadL5t8hg)
